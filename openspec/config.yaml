@@ -4,15 +4,14 @@ schema: spec-driven
 context: |
   GenPDF: Motor de renderizado PDF editorial.
   REGLAS CRÍTICAS DE CONTENIDO, PAGINACIÓN Y PLANTILLAS:
-  1. PLANTILLAS ESTÉTICAS: Las maquetas estéticas (colores, fuentes, densidad) residen en la carpeta templates/ (ej: editorial_clean.json, executive_dark.json, modern_tech.json). Se seleccionan por su nombre en layout.json o mediante el flag --template en CLI.
-  2. PROHIBIDO RESUMIR: Nunca resumir, sintetizar ni recortar el documento original. Todo el texto final debe contener la totalidad del texto fuente original.
+  1. MODELO HÍBRIDO EDITORIAL: El PDF final debe conservar el 100% del texto original narrativo E incluir agregados sinópticos didácticos (callouts, card grids, metric strips, comparison tables, visual summaries, checklists) para resaltar y esquematizar las ideas clave sin perder detalle.
+  2. PLANTILLAS ESTÉTICAS: Las maquetas estéticas residen en templates/ (ej: hbr_editorial.json, mckinsey_analytical.json, financial_times.json, stripe_tech.json).
   3. SIN NOTAS DE ANÁLISIS INTERNO: No incluir en el PDF final análisis del documento, notas internas de verificación de datos ni comentarios de QA.
   4. PREVENCIÓN DE TÍTULOS HUÉRFANOS: Los títulos y encabezados de sección no deben quedar posicionados al final de una página si su contenido asociado no cabe (keepWithNext=True).
 
 # Per-artifact rules
 rules:
   layout:
-    - Usar referencias a plantillas predefinidas en templates/ mediante style_name.
-    - Conservar el 100% del texto original sin resúmenes ni omisiones.
+    - Conservar el 100% del texto original e intercalar componentes sinópticos complementarios.
     - Excluir notas internas de verificación o comentarios de QA.
-    - Garantizar que los títulos tengan propiedad de continuidad con su bloque de contenido (keepWithNext=True).
+    - Garantizar continuidad de títulos con su contenido (keepWithNext=True).
