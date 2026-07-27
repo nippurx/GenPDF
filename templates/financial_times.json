@@ -1,0 +1,17 @@
+{
+  "style_name": "financial_times",
+  "name": "Financial Times Couture Style",
+  "description": "Estilo de prensa económica sofisticada inspirado en Financial Times: Fondo papel tibio (#FFF1E5), Azul Marino Claret (#0A192F), Acento Terracota (#C7402D) y texto Pizarra (#2B2B2B).",
+  "page_size": "A4",
+  "orientation": "portrait",
+  "density": "media",
+  "palette": {
+    "primary": "#0A192F",
+    "secondary": "#2B2B2B",
+    "accent": "#C7402D",
+    "background": "#FFFFFF",
+    "surface": "#FFF1E5",
+    "text": "#2B2B2B",
+    "muted_text": "#666666"
+  }
+}

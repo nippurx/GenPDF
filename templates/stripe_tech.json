@@ -1,0 +1,17 @@
+{
+  "style_name": "stripe_tech",
+  "name": "Stripe Modern Minimalist Tech Style",
+  "description": "Estilo tecnológico ultralimpio basado en la documentación de Stripe y Vercel: Carbón puro (#0A0A0A), Índigo eléctrico de acento (#6366F1), Zinc neutro (#F4F4F5) y gris mate (#71717A).",
+  "page_size": "A4",
+  "orientation": "portrait",
+  "density": "media",
+  "palette": {
+    "primary": "#0A0A0A",
+    "secondary": "#27272A",
+    "accent": "#6366F1",
+    "background": "#FFFFFF",
+    "surface": "#F4F4F5",
+    "text": "#18181B",
+    "muted_text": "#71717A"
+  }
+}

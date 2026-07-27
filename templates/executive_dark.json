@@ -1,0 +1,17 @@
+{
+  "style_name": "executive_dark",
+  "name": "McKinsey Corporate Analytical Style",
+  "description": "Estilo corporativo riguroso inspirado en McKinsey & Company: Azul Noche profundo (#002B49), Azul Steel de acento (#00A3E0), superficies Slate grisáceas (#F1F5F9) y tipografía Navy (#0F172A).",
+  "page_size": "A4",
+  "orientation": "portrait",
+  "density": "media",
+  "palette": {
+    "primary": "#002B49",
+    "secondary": "#334155",
+    "accent": "#00A3E0",
+    "background": "#FFFFFF",
+    "surface": "#F1F5F9",
+    "text": "#0F172A",
+    "muted_text": "#475569"
+  }
+}

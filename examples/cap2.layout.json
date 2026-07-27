@@ -1,0 +1,1348 @@
+{
+  "document": {
+    "title": "Salir del modo supervivencia",
+    "subtitle": "Cómo crear margen, capital y equipo cuando todo parece ir en contra",
+    "language": "es-LATAM",
+    "audience": "Emprendedores novatos, subestimados o con recursos limitados que necesitan ordenar prioridades para avanzar.",
+    "tone": "Claro, profesional, editorial y didáctico",
+    "source_type": "docx",
+    "editorial_goal": "Transformar el capítulo en una lectura visual, escaneable y accionable, destacando el método emprendedor: estabilizarse, validar demanda, generar capital, investigar, formar equipo y pivotar."
+  },
+  "theme": {
+    "style_name": "Emprendedor estratégico limpio",
+    "page_size": "A4",
+    "orientation": "portrait",
+    "density": "media",
+    "palette": {
+      "primary": "role.brand.primary",
+      "secondary": "role.brand.secondary",
+      "accent": "role.brand.accent",
+      "background": "role.page.background",
+      "surface": "role.card.surface",
+      "text": "role.text.primary",
+      "muted_text": "role.text.muted"
+    },
+    "typography": {
+      "heading": "role.font.heading",
+      "body": "role.font.body",
+      "caption": "role.font.caption"
+    }
+  },
+  "sections": [
+    {
+      "id": "sec-00-cover",
+      "title": "Capítulo 2",
+      "summary": "Portada editorial del capítulo con foco en la transición de supervivencia a estrategia.",
+      "source_span": "cap2.docx, pág. 1",
+      "components": [
+        {
+          "id": "cmp-000-title-page",
+          "type": "title_page",
+          "variant": "chapter-opener",
+          "purpose": "Presentar el tema central del capítulo con jerarquía visual fuerte.",
+          "importance": "high",
+          "source_span": "Capítulo 2; Salir del modo supervivencia: cómo crear margen, capital y equipo cuando todo parece ir en contra",
+          "content": {
+            "eyebrow": "Capítulo 2",
+            "title": "Salir del modo supervivencia",
+            "subtitle": "Cómo crear margen, capital y equipo cuando todo parece ir en contra",
+            "visual_motif": "De caos operativo a estructura emprendedora",
+            "keywords": [
+              "supervivencia",
+              "margen",
+              "capital",
+              "equipo",
+              "validación",
+              "pivot"
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "hero",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "target",
+            "emphasis": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-01-intro",
+      "title": "Introducción",
+      "summary": "El capítulo muestra que antes de construir una empresa de alto valor, Glenn necesita recuperar control sobre su cuerpo, dinero, tiempo y entorno.",
+      "source_span": "cap2.docx, págs. 1-2",
+      "components": [
+        {
+          "id": "cmp-010-section-intro",
+          "type": "section_intro",
+          "variant": "contextual-opening",
+          "purpose": "Abrir la lectura con el conflicto central del episodio.",
+          "importance": "high",
+          "source_span": "Introducción",
+          "content": {
+            "title": "La empresa empieza antes que la empresa",
+            "body": "Glenn Stearns enfrenta una etapa límite: antes de construir un negocio de alto valor, primero debe recuperar control sobre su cuerpo, su dinero, su tiempo y su entorno.",
+            "context": "La meta sigue siendo enorme: crear una empresa valiosa en 90 días con recursos mínimos, sin fortuna, sin nombre, sin contactos previos y en una ciudad donde nadie le debe nada."
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "book-open",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-011-important",
+          "type": "callout_important",
+          "variant": "central-lesson",
+          "purpose": "Destacar la enseñanza principal de la introducción.",
+          "importance": "high",
+          "source_span": "ningún emprendedor puede pensar en grande si primero no resuelve lo básico",
+          "content": {
+            "title": "Idea central",
+            "body": "Ningún emprendedor puede pensar en grande si primero no resuelve lo básico."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "alert-triangle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-012-visual-summary",
+          "type": "visual_summary",
+          "variant": "method-strip",
+          "purpose": "Sintetizar el recorrido metodológico del capítulo.",
+          "importance": "high",
+          "source_span": "Empieza con supervivencia, observación, negociación, ventas rápidas, investigación de mercado y construcción de equipo.",
+          "content": {
+            "title": "El método que aparece en el capítulo",
+            "items": [
+              {
+                "label": "Supervivencia",
+                "description": "Resolver lo básico para recuperar capacidad operativa."
+              },
+              {
+                "label": "Observación",
+                "description": "Detectar activos, necesidades y señales del mercado."
+              },
+              {
+                "label": "Negociación",
+                "description": "Comprar o acordar desde la necesidad real del otro."
+              },
+              {
+                "label": "Ventas rápidas",
+                "description": "Convertir oportunidades en efectivo inicial."
+              },
+              {
+                "label": "Investigación",
+                "description": "Usar recursos gratuitos y datos antes de elegir mercado."
+              },
+              {
+                "label": "Equipo",
+                "description": "Sumar talento mediante visión, propiedad y compromiso."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "secondary",
+            "icon": "map",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-02-supervivencia",
+      "title": "Salir del modo supervivencia",
+      "summary": "La salud, el descanso y una base mínima no aparecen como comodidad, sino como infraestructura para pensar y ejecutar.",
+      "source_span": "cap2.docx, págs. 1-4",
+      "components": [
+        {
+          "id": "cmp-020-definition",
+          "type": "definition_box",
+          "variant": "concept-definition",
+          "purpose": "Definir la idea de estabilidad mínima como infraestructura mental.",
+          "importance": "high",
+          "source_span": "La estabilidad mínima no es comodidad. Es infraestructura mental.",
+          "content": {
+            "term": "Estabilidad mínima",
+            "definition": "Condición básica que permite pensar, decidir, vender, negociar y construir sin estar atrapado por necesidades urgentes.",
+            "not_this": "Comodidad o lujo.",
+            "this_is": "Infraestructura mental y operativa."
+          },
+          "layout": {
+            "width": "half",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "check-circle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-021-warning",
+          "type": "callout_warning",
+          "variant": "false-economy",
+          "purpose": "Advertir que descuidar la salud puede destruir la capacidad de emprender.",
+          "importance": "high",
+          "source_span": "Ahorrar dinero a costa de destruir su salud habría sido una falsa economía.",
+          "content": {
+            "title": "Falsa economía",
+            "body": "Ahorrar dinero a costa de destruir la salud puede terminar con todo el proyecto: sin cuerpo operativo no hay ventas, negociación ni estrategia."
+          },
+          "layout": {
+            "width": "half",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "warning",
+            "icon": "alert-triangle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-022-card-grid",
+          "type": "card_grid",
+          "variant": "operational-needs",
+          "purpose": "Mostrar qué necesidades básicas bloquean o habilitan la ejecución.",
+          "importance": "medium",
+          "source_span": "dónde va a dormir, cómo se va a calentar o qué va a comer",
+          "content": {
+            "title": "Necesidades que condicionan la estrategia",
+            "cards": [
+              {
+                "title": "Descanso",
+                "body": "Dormir bajo techo recupera energía y claridad."
+              },
+              {
+                "title": "Salud",
+                "body": "El cuerpo funciona como capital de trabajo."
+              },
+              {
+                "title": "Higiene y espacio",
+                "body": "Una base permite planificar, bañarse, ordenar y enfocarse."
+              },
+              {
+                "title": "Tiempo mental",
+                "body": "Salir del caos libera atención para crear empresa."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "surface",
+            "icon": "home",
+            "emphasis": "medium"
+          }
+        },
+        {
+          "id": "cmp-023-quote",
+          "type": "quote",
+          "variant": "pull-quote",
+          "purpose": "Convertir una frase conceptual en ancla visual.",
+          "importance": "high",
+          "source_span": "antes de escalar, hay que estabilizarse",
+          "content": {
+            "quote": "Antes de escalar, hay que estabilizarse.",
+            "attribution": "Lección del capítulo"
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "target",
+            "emphasis": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-03-capital-inicial",
+      "title": "Crear capital desde activos subvalorados",
+      "summary": "Glenn convierte activos abandonados y oportunidades poco visibles en capital inicial mediante demanda validada, selección y negociación.",
+      "source_span": "cap2.docx, págs. 2-8",
+      "components": [
+        {
+          "id": "cmp-030-process",
+          "type": "process_steps",
+          "variant": "reverse-selling",
+          "purpose": "Explicar la estrategia de ventas inversa: encontrar comprador antes que producto.",
+          "importance": "high",
+          "source_span": "encontrar primero al comprador y luego retroceder",
+          "content": {
+            "title": "Ventas inversas: del comprador al producto",
+            "steps": [
+              {
+                "number": 1,
+                "title": "Detectar demanda",
+                "body": "Identificar quién podría pagar por un activo o solución específica."
+              },
+              {
+                "number": 2,
+                "title": "Buscar suministro",
+                "body": "Salir a encontrar el producto que responde a esa demanda."
+              },
+              {
+                "number": 3,
+                "title": "Filtrar calidad",
+                "body": "Descartar lo desgastado, inútil o difícil de vender."
+              },
+              {
+                "number": 4,
+                "title": "Negociar",
+                "body": "Comprar o conseguir el activo en condiciones favorables."
+              },
+              {
+                "number": 5,
+                "title": "Convertir en efectivo",
+                "body": "Vender al comprador o canal validado."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "repeat",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-031-warning",
+          "type": "callout_warning",
+          "variant": "data-conflict",
+          "purpose": "Señalar una inconsistencia interna del texto fuente sin corregirla ni inventar.",
+          "importance": "high",
+          "source_span": "La cifra exacta necesita verificación, porque aparece una referencia a 100 dólares y otra a 1.600 dólares.",
+          "content": {
+            "title": "Dato a verificar",
+            "body": "La cifra exacta de la venta de los neumáticos necesita verificación: el texto menciona una referencia a 100 dólares y otra a 1.600 dólares."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "warning",
+            "icon": "alert-triangle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-032-comparison",
+          "type": "comparison_table",
+          "variant": "expense-vs-operating-condition",
+          "purpose": "Distinguir gasto superficial de condición operativa.",
+          "importance": "medium",
+          "source_span": "el emprendedor debe distinguir entre gasto y condición operativa",
+          "content": {
+            "title": "Gasto vs. condición operativa",
+            "columns": [
+              "Decisión",
+              "Cuando es gasto",
+              "Cuando es condición operativa"
+            ],
+            "rows": [
+              [
+                "Alquiler",
+                "Cuando busca apariencia o comodidad innecesaria.",
+                "Cuando permite dormir, pensar, bañarse, planificar y ejecutar."
+              ],
+              [
+                "Equipamiento básico",
+                "Cuando decora una empresa que todavía no existe.",
+                "Cuando permite trabajar mejor con recursos mínimos."
+              ],
+              [
+                "Austeridad",
+                "Cuando se vuelve abandono personal.",
+                "Cuando protege capital sin destruir energía operativa."
+              ]
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "secondary",
+            "icon": "scale",
+            "emphasis": "medium"
+          }
+        },
+        {
+          "id": "cmp-033-metric-strip",
+          "type": "metric_strip",
+          "variant": "capital-moments",
+          "purpose": "Resaltar cifras relevantes que estructuran la toma de decisiones.",
+          "importance": "medium",
+          "source_span": "435 dólares mensuales; 700 dólares; 3.900 dólares; alrededor de 10.000 dólares; 90 días",
+          "content": {
+            "title": "Cifras que ordenan el capítulo",
+            "metrics": [
+              {
+                "label": "Plazo del desafío",
+                "value": "90 días",
+                "note": "Marco temporal de la meta."
+              },
+              {
+                "label": "Apartamento",
+                "value": "435 dólares/mes",
+                "note": "Base de operaciones mínima."
+              },
+              {
+                "label": "Honda Civic",
+                "value": "700 → 3.900 dólares",
+                "note": "Compra, mejora y reventa con margen."
+              },
+              {
+                "label": "Capital buscado",
+                "value": "≈ 10.000 dólares",
+                "note": "Dinero de maniobra mencionado en el texto."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "bar-chart-3",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-04-mercado",
+      "title": "Investigar antes de elegir mercado",
+      "summary": "La oportunidad de la cervecería artesanal se analiza por señales reales: crecimiento, cultura local, colaboración y posibilidad de usar infraestructura existente.",
+      "source_span": "cap2.docx, págs. 4-6",
+      "components": [
+        {
+          "id": "cmp-040-callout-tip",
+          "type": "callout_tip",
+          "variant": "free-resources",
+          "purpose": "Mostrar que los recursos gratuitos pueden reemplazar parte del capital inicial.",
+          "importance": "high",
+          "source_span": "cuando no tienes dinero, necesitas apoyarte más en información, redes y recursos gratuitos",
+          "content": {
+            "title": "Cuando falta dinero, aumenta el valor de la información",
+            "body": "Glenn usa el Centro de Desarrollo de Pequeñas Empresas para acceder a asesoría, espacio, computadoras, reuniones e investigación de mercado."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "lightbulb",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-041-card-grid",
+          "type": "card_grid",
+          "variant": "market-signals",
+          "purpose": "Convertir los criterios de elección de mercado en tarjetas escaneables.",
+          "importance": "high",
+          "source_span": "crecimiento del sector, cultura local, colaboración entre cerveceros y posibilidad de reducir barreras de entrada usando infraestructura existente",
+          "content": {
+            "title": "Señales que vuelven atractiva una oportunidad",
+            "cards": [
+              {
+                "title": "Crecimiento",
+                "body": "El sector muestra movimiento y potencial."
+              },
+              {
+                "title": "Cultura local",
+                "body": "El producto puede conectarse con identidad y comunidad."
+              },
+              {
+                "title": "Colaboración",
+                "body": "Los actores locales comparten desafíos, conocimientos o infraestructura."
+              },
+              {
+                "title": "Menores barreras",
+                "body": "La infraestructura existente puede reducir inversión inicial."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "surface",
+            "icon": "map",
+            "emphasis": "medium"
+          }
+        },
+        {
+          "id": "cmp-042-definition",
+          "type": "definition_box",
+          "variant": "brand-identity",
+          "purpose": "Explicar que la cervecería se piensa como experiencia y pertenencia, no solo como producto.",
+          "importance": "medium",
+          "source_span": "Una cervecería no es sólo cerveza. Puede ser experiencia, comunidad, comida, marca local, orgullo de ciudad y punto de encuentro.",
+          "content": {
+            "term": "Negocio con pertenencia",
+            "definition": "Modelo que no vende solo un producto, sino una experiencia conectada con comunidad, identidad local y punto de encuentro.",
+            "examples_from_source": [
+              "cerveza",
+              "comida",
+              "marca local",
+              "orgullo de ciudad",
+              "punto de encuentro"
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "secondary",
+            "icon": "users",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-05-autos",
+      "title": "Generar capital con autos usados",
+      "summary": "La compraventa de autos usados permite mostrar ineficiencias de mercado, rechazo como información y margen construido desde la compra.",
+      "source_span": "cap2.docx, págs. 6-8",
+      "components": [
+        {
+          "id": "cmp-050-flowchart",
+          "type": "flowchart_mermaid",
+          "variant": "market-inefficiency",
+          "purpose": "Visualizar la lógica de compraventa con margen.",
+          "importance": "high",
+          "source_span": "comprar barato, mejorar lo necesario y vender con margen",
+          "content": {
+            "title": "Cómo se crea margen en la reventa",
+            "asset_id": "asset-flow-autos"
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "git-branch",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-051-important",
+          "type": "callout_important",
+          "variant": "buying-margin",
+          "purpose": "Destacar el principio central de la operación con el Honda Civic.",
+          "importance": "high",
+          "source_span": "La ganancia no nace solo al vender. Nace al comprar por debajo del valor potencial.",
+          "content": {
+            "title": "El margen empieza antes de vender",
+            "body": "La ganancia no nace solo al vender. Nace al comprar por debajo del valor potencial, en el contexto correcto y con una salida probable."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "target",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-052-comparison",
+          "type": "comparison_table",
+          "variant": "rejection-as-data",
+          "purpose": "Reformular el rechazo como señal útil del mercado.",
+          "importance": "medium",
+          "source_span": "el rechazo es información",
+          "content": {
+            "title": "Rechazo: derrota vs. información",
+            "columns": [
+              "Lectura del rechazo",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "Tomarlo como derrota personal",
+                "Abandono prematuro o frustración."
+              ],
+              [
+                "Tomarlo como información de mercado",
+                "Ajuste del perfil de vendedor, contexto y propuesta."
+              ],
+              [
+                "Insistir sin aprender",
+                "Pérdida de tiempo en lugares sin oportunidad."
+              ]
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "secondary",
+            "icon": "search",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-06-equipo",
+      "title": "Reclutar sin dinero para sueldos",
+      "summary": "Cuando no hay salario inmediato, Glenn ofrece visión, participación, propósito y una oportunidad creíble.",
+      "source_span": "cap2.docx, págs. 8-9",
+      "components": [
+        {
+          "id": "cmp-060-card-grid",
+          "type": "card_grid",
+          "variant": "team-value-proposition",
+          "purpose": "Mostrar qué debe ofrecer una propuesta de equipo cuando falta capital.",
+          "importance": "high",
+          "source_span": "propiedad, aprendizaje, propósito, participación y una oportunidad creíble",
+          "content": {
+            "title": "Qué puede reemplazar parte del capital financiero",
+            "cards": [
+              {
+                "title": "Propiedad",
+                "body": "Participación real en el proyecto."
+              },
+              {
+                "title": "Aprendizaje",
+                "body": "Experiencia directa construyendo desde cero."
+              },
+              {
+                "title": "Propósito",
+                "body": "Una razón clara para comprometerse."
+              },
+              {
+                "title": "Participación",
+                "body": "Espacio para aportar talento y criterio."
+              },
+              {
+                "title": "Oportunidad creíble",
+                "body": "Un camino posible, no una promesa vacía."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "surface",
+            "icon": "users",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-061-checklist",
+          "type": "checklist",
+          "variant": "candidate-filter",
+          "purpose": "Convertir los criterios de selección de socios en una herramienta práctica.",
+          "importance": "medium",
+          "source_span": "observa el lenguaje corporal, el contacto visual, cuánto sostienen la mirada, cómo reaccionan, qué energía transmiten",
+          "content": {
+            "title": "Filtro para socios iniciales",
+            "items": [
+              "Actitud ante la incertidumbre.",
+              "Compromiso con la visión.",
+              "Energía y resiliencia.",
+              "Capacidad para complementar debilidades del fundador.",
+              "Transparencia respecto de riesgos y expectativas.",
+              "Confianza recíproca con el líder y el equipo."
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "check-circle",
+            "emphasis": "medium"
+          }
+        },
+        {
+          "id": "cmp-062-warning",
+          "type": "callout_warning",
+          "variant": "free-work-risk",
+          "purpose": "Advertir sobre el riesgo de pedir trabajo sin sueldo sin ofrecer valor real.",
+          "importance": "high",
+          "source_span": "Cuando no puedes pagar salarios, necesitas ofrecer algo real",
+          "content": {
+            "title": "No todo se resuelve con entusiasmo",
+            "body": "Cuando no puedes pagar salarios, necesitas ofrecer algo real: propiedad, aprendizaje, propósito, participación y una oportunidad creíble."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "warning",
+            "icon": "alert-triangle",
+            "emphasis": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-07-legal-pivot",
+      "title": "Validación legal y pivot",
+      "summary": "La barrera legal obliga a separar visión de táctica: el plan original puede fallar sin que la visión deba abandonarse.",
+      "source_span": "cap2.docx, págs. 9-10",
+      "components": [
+        {
+          "id": "cmp-070-warning",
+          "type": "callout_warning",
+          "variant": "legal-validation",
+          "purpose": "Destacar la advertencia más fuerte del capítulo.",
+          "importance": "high",
+          "source_span": "todo modelo regulado exige validación legal temprana",
+          "content": {
+            "title": "Validación legal temprana",
+            "body": "Todo modelo regulado exige validar permisos, licencias, requisitos y tiempos antes de invertir fuerte en marca, equipo o infraestructura."
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": true,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "warning",
+            "icon": "alert-triangle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-071-metric-strip",
+          "type": "metric_strip",
+          "variant": "license-timing",
+          "purpose": "Resaltar los plazos legales que vuelven inviable el modelo original dentro de 90 días.",
+          "importance": "high",
+          "source_span": "licencia estatal puede tardar entre 60 y 75 días, y la licencia federal puede demorarse entre 40 y 100 días",
+          "content": {
+            "title": "Tiempos legales mencionados",
+            "metrics": [
+              {
+                "label": "Licencia estatal",
+                "value": "60-75 días",
+                "note": "Plazo indicado en el texto."
+              },
+              {
+                "label": "Licencia federal",
+                "value": "40-100 días",
+                "note": "Puede variar por cierres de gobierno o trabas burocráticas."
+              },
+              {
+                "label": "Plazo del desafío",
+                "value": "90 días",
+                "note": "El modelo original queda técnicamente comprometido."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "calendar",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-072-comparison",
+          "type": "comparison_table",
+          "variant": "pivot-vs-stubbornness",
+          "purpose": "Aclarar la diferencia entre perseverancia y terquedad.",
+          "importance": "high",
+          "source_span": "no confunde perseverancia con terquedad",
+          "content": {
+            "title": "Pivotar no es rendirse",
+            "columns": [
+              "Concepto",
+              "Qué significa",
+              "Riesgo"
+            ],
+            "rows": [
+              [
+                "Perseverancia",
+                "Mantener la visión y ajustar el camino.",
+                "Requiere aceptar datos incómodos."
+              ],
+              [
+                "Terquedad",
+                "Defender una táctica inviable por orgullo.",
+                "Puede destruir tiempo, capital y confianza."
+              ],
+              [
+                "Pivot",
+                "Cambiar la táctica sin abandonar el objetivo central.",
+                "Debe basarse en restricciones reales, no en impulso."
+              ]
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "git-branch",
+            "emphasis": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-08-metodo",
+      "title": "Del caos a la estructura",
+      "summary": "La evolución real del capítulo es pasar de la supervivencia a una estructura mínima de capital, información, contactos, equipo y adaptación.",
+      "source_span": "cap2.docx, págs. 10-11",
+      "components": [
+        {
+          "id": "cmp-080-flowchart",
+          "type": "flowchart_mermaid",
+          "variant": "chapter-method",
+          "purpose": "Visualizar el método completo detectado en el capítulo.",
+          "importance": "high",
+          "source_span": "observar, moverse, validar, vender, aprender, ajustar y seguir",
+          "content": {
+            "title": "El método del capítulo",
+            "asset_id": "asset-flow-metodo"
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": true,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "map",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-081-quote",
+          "type": "quote",
+          "variant": "chapter-synthesis",
+          "purpose": "Cerrar la primera parte narrativa con una frase memorable.",
+          "importance": "high",
+          "source_span": "Esa transición es el verdadero método: observar, moverse, validar, vender, aprender, ajustar y seguir.",
+          "content": {
+            "quote": "Observar, moverse, validar, vender, aprender, ajustar y seguir.",
+            "attribution": "Síntesis del método"
+          },
+          "layout": {
+            "width": "full",
+            "position": "inline",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "target",
+            "emphasis": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-09-principios",
+      "title": "Principios emprendedores detectados",
+      "summary": "Los 15 principios se reorganizan en grupos temáticos para mejorar lectura, escaneo y aplicación práctica.",
+      "source_span": "cap2.docx, págs. 11-16",
+      "components": [
+        {
+          "id": "cmp-090-mindmap",
+          "type": "mindmap_mermaid",
+          "variant": "principles-taxonomy",
+          "purpose": "Agrupar los 15 principios en una taxonomía didáctica.",
+          "importance": "high",
+          "source_span": "Principios emprendedores detectados",
+          "content": {
+            "title": "Mapa de principios del capítulo",
+            "asset_id": "asset-mindmap-principios"
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": true,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "network",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-091-card-grid",
+          "type": "card_grid",
+          "variant": "principles-cards",
+          "purpose": "Presentar los 15 principios como tarjetas breves y escaneables.",
+          "importance": "high",
+          "source_span": "Principio 1 a Principio 15",
+          "content": {
+            "title": "15 principios emprendedores",
+            "cards": [
+              {
+                "title": "1. Primero sobrevivir, después escalar",
+                "body": "No se puede construir estrategia desde el caos absoluto."
+              },
+              {
+                "title": "2. La estabilidad mínima es una inversión",
+                "body": "Un gasto básico puede ser una base de operaciones."
+              },
+              {
+                "title": "3. Primero encuentra al comprador",
+                "body": "Validar demanda antes de crear reduce riesgo."
+              },
+              {
+                "title": "4. El valor puede estar oculto",
+                "body": "Activos descartados pueden convertirse en capital si hay demanda."
+              },
+              {
+                "title": "5. El rechazo es información",
+                "body": "Cada no ayuda a ajustar cliente, contexto y propuesta."
+              },
+              {
+                "title": "6. La ganancia se construye al comprar bien",
+                "body": "El margen empieza en la entrada, no solo en la venta."
+              },
+              {
+                "title": "7. Los recursos gratuitos reemplazan dinero",
+                "body": "Información, asesoría y redes reducen errores."
+              },
+              {
+                "title": "8. El mercado se elige por condiciones",
+                "body": "No basta con que una idea guste."
+              },
+              {
+                "title": "9. La colaboración puede ser ventaja",
+                "body": "Un ecosistema abierto acelera aprendizaje."
+              },
+              {
+                "title": "10. La marca nace de una identidad concreta",
+                "body": "Copiar tendencias sin identidad vuelve reemplazable."
+              },
+              {
+                "title": "11. Un equipo inicial necesita visión",
+                "body": "Sin sueldos, se debe ofrecer valor real."
+              },
+              {
+                "title": "12. Contrata para cubrir debilidades",
+                "body": "El fundador no debe intentar saberlo todo."
+              },
+              {
+                "title": "13. La personalidad importa",
+                "body": "La resiliencia pesa más en etapas inciertas."
+              },
+              {
+                "title": "14. La ley define viabilidad",
+                "body": "Permisos y licencias pueden cambiar el plan completo."
+              },
+              {
+                "title": "15. Pivotar no es rendirse",
+                "body": "La visión puede mantenerse mientras cambia la táctica."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": false
+          },
+          "style": {
+            "color_role": "surface",
+            "icon": "lightbulb",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-10-guia",
+      "title": "Guía paso a paso para el emprendedor",
+      "summary": "Los 15 pasos se transforman en una secuencia operativa que el lector puede usar como hoja de ruta.",
+      "source_span": "cap2.docx, págs. 16-22",
+      "components": [
+        {
+          "id": "cmp-100-process",
+          "type": "process_steps",
+          "variant": "entrepreneur-roadmap",
+          "purpose": "Convertir la guía en una hoja de ruta ordenada y accionable.",
+          "importance": "high",
+          "source_span": "Guía paso a paso para el emprendedor; Paso 1 a Paso 15",
+          "content": {
+            "title": "Hoja de ruta práctica",
+            "steps": [
+              {
+                "number": 1,
+                "title": "Evalúa tu estado real",
+                "body": "Revisa tu situación física, mental y económica antes de tomar decisiones grandes."
+              },
+              {
+                "number": 2,
+                "title": "Calcula tu supervivencia operativa",
+                "body": "Define cuánto necesitas para sostenerte durante los próximos días o semanas."
+              },
+              {
+                "number": 3,
+                "title": "Busca dinero rápido sin traicionar la estrategia",
+                "body": "Identifica oportunidades inmediatas de efectivo con margen razonable."
+              },
+              {
+                "number": 4,
+                "title": "Encuentra primero al comprador",
+                "body": "Valida demanda antes de conseguir o crear el producto."
+              },
+              {
+                "number": 5,
+                "title": "Busca activos subvalorados",
+                "body": "Encuentra recursos que otros no están aprovechando."
+              },
+              {
+                "number": 6,
+                "title": "Negocia desde la necesidad del otro",
+                "body": "Comprende qué problema resuelve tu propuesta para la otra parte."
+              },
+              {
+                "number": 7,
+                "title": "Mejora el valor percibido",
+                "body": "Aumenta presentación, utilidad o claridad sin sobreinvertir."
+              },
+              {
+                "number": 8,
+                "title": "Usa recursos gratuitos",
+                "body": "Busca instituciones, asesoría, datos, espacios o herramientas."
+              },
+              {
+                "number": 9,
+                "title": "Analiza varios mercados",
+                "body": "Compara demanda, competencia, costos, regulación y aliados."
+              },
+              {
+                "number": 10,
+                "title": "Busca sectores colaborativos",
+                "body": "Identifica ecosistemas que reduzcan aprendizaje y costos."
+              },
+              {
+                "number": 11,
+                "title": "Diseña una propuesta de equipo",
+                "body": "Define qué ofreces si no puedes pagar sueldos."
+              },
+              {
+                "number": 12,
+                "title": "Recluta para complementar debilidades",
+                "body": "Suma perfiles que cubran tus carencias operativas."
+              },
+              {
+                "number": 13,
+                "title": "Evalúa compromiso, no solo habilidad",
+                "body": "Observa actitud, energía, comunicación y visión de largo plazo."
+              },
+              {
+                "number": 14,
+                "title": "Valida lo legal cuanto antes",
+                "body": "Consulta permisos, licencias, requisitos y tiempos reales."
+              },
+              {
+                "number": 15,
+                "title": "Prepara un pivot",
+                "body": "Mantén el objetivo, cambia el camino si es necesario."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": true,
+            "keep_together": false
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "list-checks",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-101-worksheet",
+          "type": "worksheet",
+          "variant": "operational-survival",
+          "purpose": "Convertir los primeros pasos en una plantilla de trabajo del lector.",
+          "importance": "medium",
+          "source_span": "Paso 1: Evalúa tu estado real; Paso 2: Calcula tu supervivencia operativa",
+          "content": {
+            "title": "Mini hoja de trabajo: supervivencia operativa",
+            "fields": [
+              {
+                "label": "Qué me falta para operar con claridad",
+                "placeholder": "Sueño, comida, transporte, salud, espacio, conexión, herramientas."
+              },
+              {
+                "label": "Mi meta financiera inmediata",
+                "placeholder": "Monto necesario para los próximos días o semanas."
+              },
+              {
+                "label": "Gasto esencial que mejora mi ejecución",
+                "placeholder": "Internet, computadora, espacio tranquilo, transporte o descanso."
+              },
+              {
+                "label": "Gasto de apariencia que debo evitar",
+                "placeholder": "Elementos que simulan empresa pero no aumentan ejecución."
+              }
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "surface",
+            "icon": "clipboard-list",
+            "emphasis": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec-11-checklist-cierre",
+      "title": "Checklist final, resumen y cierre",
+      "summary": "El cierre consolida la lectura en una lista de revisión, un resumen ejecutivo y una conclusión motivadora realista.",
+      "source_span": "cap2.docx, págs. 22-24",
+      "components": [
+        {
+          "id": "cmp-110-checklist",
+          "type": "checklist",
+          "variant": "chapter-final-check",
+          "purpose": "Convertir las preguntas finales en herramienta de autoevaluación.",
+          "importance": "high",
+          "source_span": "Checklist final del capítulo",
+          "content": {
+            "title": "Checklist final del capítulo",
+            "items": [
+              "¿Tengo resueltas mis necesidades mínimas para poder pensar con claridad?",
+              "¿Sé cuánto dinero necesito para dejar de operar en modo supervivencia?",
+              "¿Estoy cuidando mi salud como parte del capital de trabajo?",
+              "¿Estoy buscando compradores antes de buscar productos?",
+              "¿Puedo identificar una demanda real en mi entorno?",
+              "¿Estoy viendo valor donde otros ven desecho o activos sin uso?",
+              "¿Sé negociar desde la necesidad del otro?",
+              "¿Estoy interpretando el rechazo como información de mercado?",
+              "¿Tengo claro qué activos puedo comprar barato y vender con margen?",
+              "¿Estoy mejorando el valor percibido de lo que vendo?",
+              "¿Estoy usando recursos gratuitos de asesoría, investigación o espacio?",
+              "¿Analicé varios mercados antes de elegir una idea?",
+              "¿Conozco las barreras de entrada de mi industria?",
+              "¿Estoy observando si mi sector permite colaboración?",
+              "¿Tengo una propuesta clara para atraer socios si no puedo pagar sueldos?",
+              "¿Sé qué debilidades necesito compensar con mi equipo?",
+              "¿Estoy evaluando personalidad, compromiso y resiliencia?",
+              "¿Estoy siendo transparente con quienes quiero sumar?",
+              "¿Validé permisos, licencias y tiempos legales?",
+              "¿Tengo una alternativa si mi plan original no puede ejecutarse?"
+            ]
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": true,
+            "keep_together": false
+          },
+          "style": {
+            "color_role": "primary",
+            "icon": "check-circle",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-111-recap",
+          "type": "recap",
+          "variant": "executive-summary",
+          "purpose": "Ofrecer un resumen ejecutivo escaneable.",
+          "importance": "high",
+          "source_span": "Resumen ejecutivo",
+          "content": {
+            "title": "Resumen ejecutivo",
+            "body": "El método de Glenn no empieza con una gran empresa, sino con una recuperación de control. Primero enfrenta su agotamiento físico, luego consigue dinero rápido con activos abandonados, alquila una base mínima, investiga el mercado, usa recursos gratuitos, detecta oportunidades, genera capital con autos usados y forma un equipo basado en visión, propiedad compartida y compromiso.",
+            "central_lesson": "Emprender con pocos recursos exige orden de prioridades: sobrevivir, estabilizarse, validar demanda, generar capital, investigar, construir relaciones, sumar talento y adaptarse rápido."
+          },
+          "layout": {
+            "width": "full",
+            "position": "normal",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "secondary",
+            "icon": "book-open",
+            "emphasis": "high"
+          }
+        },
+        {
+          "id": "cmp-112-quote",
+          "type": "quote",
+          "variant": "closing-quote",
+          "purpose": "Cerrar con una frase fuerte del capítulo sin exagerar su significado.",
+          "importance": "high",
+          "source_span": "no necesitas controlar todas las condiciones para empezar, pero sí necesitas aprender a leer la realidad más rápido que tus problemas",
+          "content": {
+            "quote": "No necesitas controlar todas las condiciones para empezar, pero sí necesitas aprender a leer la realidad más rápido que tus problemas.",
+            "attribution": "Cierre motivador"
+          },
+          "layout": {
+            "width": "full",
+            "position": "hero",
+            "page_break_before": false,
+            "keep_together": true
+          },
+          "style": {
+            "color_role": "accent",
+            "icon": "target",
+            "emphasis": "high"
+          }
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-flow-autos",
+      "type": "mermaid",
+      "filename": "flow-autos-usados.mmd",
+      "content": "flowchart TD\nA[Concesionarios con autos indeseados] --> B[Glenn identifica presión por liquidar]\nB --> C[Compra barato]\nC --> D[Mejora presentación y estado básico]\nD --> E[Vende con mayor valor percibido]\nE --> F[Convierte ineficiencia en capital]",
+      "alt_text": "Flujo de generación de capital mediante compra, mejora y venta de autos usados."
+    },
+    {
+      "id": "asset-flow-metodo",
+      "type": "mermaid",
+      "filename": "flow-metodo-capitulo.mmd",
+      "content": "flowchart LR\nA[Sobrevivir] --> B[Estabilizarse]\nB --> C[Validar demanda]\nC --> D[Generar capital]\nD --> E[Investigar mercado]\nE --> F[Construir relaciones]\nF --> G[Sumar talento]\nG --> H[Validar legalmente]\nH --> I[Pivotar si hace falta]",
+      "alt_text": "Método del capítulo desde supervivencia hasta pivot."
+    },
+    {
+      "id": "asset-mindmap-principios",
+      "type": "mermaid",
+      "filename": "mindmap-principios.mmd",
+      "content": "mindmap\n  root((Principios emprendedores))\n    Estabilidad\n      Primero sobrevivir\n      Estabilidad mínima\n      Salud como capital\n    Demanda y capital\n      Primero comprador\n      Activos descartados\n      Comprar bien\n      Rechazo como información\n    Mercado\n      Recursos gratuitos\n      Condiciones de entrada\n      Colaboración\n      Identidad de marca\n    Equipo\n      Visión sobre salario\n      Cubrir debilidades\n      Personalidad y resiliencia\n    Adaptación\n      Validación legal\n      Pivot sin rendirse",
+      "alt_text": "Mapa mental de los principios emprendedores detectados en el capítulo."
+    }
+  ],
+  "qa": {
+    "fidelity_notes": [
+      "La especificación conserva el sentido del capítulo: salir del modo supervivencia para crear margen, capital y equipo.",
+      "Los componentes visuales se aplican sobre ideas ya presentes en el texto fuente.",
+      "No se agregaron ejemplos externos ni datos no mencionados.",
+      "La organización editorial agrupa contenido para mejorar legibilidad sin alterar el significado."
+    ],
+    "possible_risks": [
+      "La cifra de venta de los neumáticos aparece como dato a verificar porque el propio texto menciona una referencia a 100 dólares y otra a 1.600 dólares.",
+      "Los plazos de licencias se mantienen tal como aparecen en el texto, sin validación externa.",
+      "Algunos componentes sintetizan párrafos extensos; el render debería permitir expandir o contraer contenido si se desea una versión más completa."
+    ],
+    "render_notes": [
+      "Los componentes card_grid con muchas tarjetas deberían paginarse automáticamente.",
+      "El checklist final puede renderizarse en dos columnas para evitar demasiada extensión vertical.",
+      "Los diagramas Mermaid son simples y pueden convertirse a SVG antes de generar el PDF.",
+      "Los metric_strip deben usar estilo sobrio para no parecer infografías financieras exageradas.",
+      "Los callouts warning deben reservarse para salud, datos inciertos y validación legal."
+    ],
+    "missing_data": [
+      {
+        "field": "cifra_exacta_venta_neumaticos",
+        "value": null,
+        "note": "El texto fuente indica que la cifra necesita verificación."
+      },
+      {
+        "field": "fuente_externa_licencias",
+        "value": null,
+        "note": "Los plazos legales se toman solo del texto base."
+      }
+    ]
+  }
+}

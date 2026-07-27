@@ -1,0 +1,17 @@
+{
+  "style_name": "editorial_clean",
+  "name": "Harvard Business Review Style",
+  "description": "Estilo editorial prestigioso basado en Harvard Business Review: Rojo Carmesí (#990000), Carbón profundo (#1E1E1E), superficie gris claro (#F4F4F6) y acentos ámbar (#D97706).",
+  "page_size": "A4",
+  "orientation": "portrait",
+  "density": "media",
+  "palette": {
+    "primary": "#990000",
+    "secondary": "#2B2B2B",
+    "accent": "#D97706",
+    "background": "#FFFFFF",
+    "surface": "#F4F4F6",
+    "text": "#1E1E1E",
+    "muted_text": "#555555"
+  }
+}
